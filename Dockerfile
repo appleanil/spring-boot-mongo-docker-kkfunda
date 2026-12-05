@@ -1,4 +1,4 @@
-```dockerfile
+
 # Stage 1: Build application
 FROM maven:3.8.5-openjdk-8-slim AS build
 
@@ -21,4 +21,4 @@ COPY --from=build /app/target/spring-boot-mongo-1.0.jar app.jar
 EXPOSE 8080
 
 CMD ["java", "-jar", "app.jar"]
-```
+
